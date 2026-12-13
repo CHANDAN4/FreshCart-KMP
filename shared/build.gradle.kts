@@ -66,7 +66,7 @@ kotlin {
             implementation(libs.coil.network.ktor)
 
             // Navigation
-
+            implementation("androidx.navigation:navigation-compose:2.9.0")
             // DataStore
             implementation(libs.datastore.preferences.core)
 
